@@ -1,0 +1,18 @@
+# Workshop secrets & participant env files
+.env
+.env.workshop
+*.env.local
+Workshop Pre-requisite.pdf
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+uv.lock
+.pytest_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+[project]
+name = "lab4-currency-a2a-agent"
+version = "0.1.0"
+description = "Lab 4: Instrumented Currency A2A Agent exporting OpenTelemetry traces to Arize Phoenix"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[a2a,mcp]>=1.14.0",
+    "a2a-sdk>=0.2.11",
+    "litellm>=1.70.0",
+    "google-auth>=2.38.0",
+    "requests>=2.32.0",
+    "httpx>=0.28.0",
+    "uvicorn>=0.34.0",
+    "python-dotenv>=1.1.0",
+    "opentelemetry-api>=1.30.0",
+    "opentelemetry-sdk>=1.30.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.30.0",
+    "opentelemetry-instrumentation-httpx>=0.51b0",
+    "openinference-instrumentation-google-adk>=0.1.0",
+]

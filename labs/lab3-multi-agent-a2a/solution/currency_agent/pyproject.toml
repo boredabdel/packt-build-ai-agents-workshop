@@ -1,0 +1,15 @@
+[project]
+name = "lab3-currency-a2a-agent"
+version = "0.1.0"
+description = "Lab 3: Currency Agent exposed as an A2A server and registered in HashiCorp Consul"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[a2a,mcp]>=1.14.0",
+    "a2a-sdk>=0.2.11",
+    "litellm>=1.70.0",
+    "google-auth>=2.38.0",
+    "requests>=2.32.0",
+    "httpx>=0.28.0",
+    "uvicorn>=0.34.0",
+    "python-dotenv>=1.1.0",
+]

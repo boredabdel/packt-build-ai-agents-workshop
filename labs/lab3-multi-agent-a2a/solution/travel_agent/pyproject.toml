@@ -1,0 +1,15 @@
+[project]
+name = "lab3-travel-agent"
+version = "0.1.0"
+description = "Lab 3: Travel Orchestrator Agent (in-process weather_agent + Consul-discovered A2A currency_agent)"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[a2a]>=1.14.0",
+    "a2a-sdk>=0.2.11",
+    "litellm>=1.70.0",
+    "google-auth>=2.38.0",
+    "requests>=2.32.0",
+    "httpx>=0.28.0",
+    "uvicorn>=0.34.0",
+    "python-dotenv>=1.1.0",
+]

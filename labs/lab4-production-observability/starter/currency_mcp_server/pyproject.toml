@@ -1,0 +1,16 @@
+[project]
+name = "lab4-currency-mcp-server"
+version = "0.1.0"
+description = "Lab 4: Currency MCP Server with OpenTelemetry tracing + chaos outage simulation"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.9.0,<2.0.0",
+    "httpx>=0.28.0",
+    "uvicorn>=0.34.0",
+    "starlette>=0.46.0",
+    "google-auth>=2.38.0",
+    "requests>=2.32.0",
+    "opentelemetry-api>=1.30.0",
+    "opentelemetry-sdk>=1.30.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.30.0",
+]
