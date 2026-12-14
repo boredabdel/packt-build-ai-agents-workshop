@@ -22,10 +22,11 @@ If the user asks about topics unrelated to currency conversion, politely explain
 #   - description="Answers currency exchange rate and conversion questions."
 #   - instruction=SYSTEM_INSTRUCTION
 #   - tools=[get_exchange_rate, save_preferred_currency]
+
 root_agent = Agent(
     name="currency_agent",
     model=create_llm(),
     description="Answers currency exchange rate and conversion questions.",
     instruction=SYSTEM_INSTRUCTION,
-    tools=[],  # <-- TODO: register get_exchange_rate and save_preferred_currency
+    tools=[get_exchange_rate, save_preferred_currency],
 )

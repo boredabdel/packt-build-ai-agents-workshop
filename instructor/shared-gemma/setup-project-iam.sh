@@ -29,7 +29,8 @@ PROJECT_ROLES=(
   "roles/cloudbuild.builds.editor"
   "roles/artifactregistry.writer"
   "roles/logging.viewer"
-  "roles/storage.objectAdmin"
+  "roles/storage.admin"
+  "roles/serviceusage.serviceUsageConsumer"
 )
 
 for MEMBER in "$@"; do

@@ -13,8 +13,10 @@ def create_llm() -> LiteLlm:
     model_name = os.getenv("LLM_MODEL", "google/gemma-4-e4b")
     api_key = os.getenv("LLM_API_KEY", "lm-studio")
 
-    # TODO (Lab 1 - Step 3):
-    # Return a LiteLlm instance targeting the OpenAI-compatible /v1 endpoint.
-    # Hint: Prefix model_name with "openai/" unless it already contains a provider prefix
-    # (or pass f"openai/{model_name}" so LiteLLM routes to api_base cleanly).
-    raise NotImplementedError("Complete create_llm() in currency_agent/llm_config.py")
+    litellm_model = model_name if model_name.startswith("openai/") else f"openai/{model_name}"
+
+    return LiteLlm(
+        model=litellm_model,
+        api_base=api_base,
+        api_key=api_key,
+    )

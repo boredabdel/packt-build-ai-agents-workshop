@@ -9,6 +9,7 @@ __pycache__/
 *.py[cod]
 .venv/
 uv.lock
+.adk/
 .pytest_cache/
 .ruff_cache/
 
